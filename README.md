@@ -1,4 +1,4 @@
-[# Alrazi Bashir
+Alrazi Bashir
 
 Enterprise Account Executive specializing in Voice AI, CPaaS, and CCaaS
 infrastructure. Documenting real-world architectures, buyer tradeoffs,
@@ -71,38 +71,3 @@ large enterprise contact centers.
 
 [Website](https://www.alrazibashir.com) · [LinkedIn](https://linkedin.com/in/alrazibashir)
 ```
-
----
-
-### Step 3 — Update Your Bio Line
-
-1. Go to your GitHub profile: [github.com/ABashir88](https://github.com/ABashir88)
-2. Click **Edit profile** on the left side
-3. Replace your current bio with:
-```
-Enterprise Account Executive specializing in Voice AI, CPaaS, and CCaaS infrastructure. Documenting real-world architectures, buyer tradeoffs, and production deployment constraints.
-```
-
-4. Click **Save**
-
----
-
-### Step 4 — Pin Your Repositories
-
-1. On your profile page, scroll to the **Repositories** section
-2. Click **Customize your pins**
-3. Select these three repos:
-   - `enterprise-voice-ai-architectures`
-   - `razor-voice-service`
-   - `alrazibashir-site`
-4. Click **Save pins**
-
-> These three repos should permanently occupy your top row. They represent your technical range — architecture knowledge, hands-on experimentation, and product build.
-
----
-
-### Step 5 — Verify the Result
-
-After completing the steps above, open your profile in an incognito window:
-```
-https://github.com/ABashir88](https://github.com/ABashir88)
